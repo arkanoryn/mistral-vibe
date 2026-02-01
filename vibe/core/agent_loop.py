@@ -134,7 +134,7 @@ class AgentLoop:
         self._setup_middleware()
 
         system_prompt = get_universal_system_prompt(
-            self.tool_manager, config, self.skill_manager, self.agent_manager
+            self.tool_manager, self.config, self.skill_manager, self.agent_manager
         )
         self.messages = [LLMMessage(role=Role.system, content=system_prompt)]
 
